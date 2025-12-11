@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santa Claus Official Website</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>🎅 Santa Claus</h1>
+        <p>Spreading joy around the world since the 3rd century</p>
+    </header>
+
+    <section class="cv-section">
+        <h2>Santa's CV</h2>
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Details</th>
+            </tr>
+            <tr>
+                <td>Name</td>
+                <td>Santa Claus (Saint Nicholas)</td>
+            </tr>
+            <tr>
+                <td>Profession</td>
+                <td>Gift Delivery Specialist</td>
+            </tr>
+            <tr>
+                <td>Experience</td>
+                <td>1700+ years</td>
+            </tr>
+            <tr>
+                <td>Known For</td>
+                <td>Flying reindeer, chimney delivery, fat belly</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="video-section">
+        <h2>About Santa</h2>
+        <video width="480" controls>
+            <source src="santa-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <section class="form-section">
+        <h2>Send Your Christmas Wish</h2>
+        <form id="wishForm">
+            <label>Your Name:</label>
+            <input type="text" id="name" required />
+
+            <label>Your Wish:</label>
+            <textarea id="wish" required></textarea>
+
+            <label>Delivery Type:</label>
+            <select id="delivery">
+                <option value="standard">Standard (Sack on Back)</option>
+                <option value="express">Express (8 Reindeer Team)</option>
+            </select>
+
+            <button type="submit">Send to Santa</button>
+        </form>
+
+        <p id="confirmation"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Santa Claus – North Pole Headquarters</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
